@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EL JOC DEL PENJAT</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body onload="Inicialitzar()">
+    <h1>EL JOC DEL PENJAT</h1>
+    
+    <div class="penjat">
+        <img id="imagen" src="./IMG/PENJAT/A0.png" alt="">
+        <p class="paraula" id="paraula"></p>
+       
+        <form id="formulario">
+            <input type="text" id="input_lletra" placeholder="lletra">
+        </form>
+
+        <button id="boto1" class="boto1" onclick="Enviar()">ENVIAR</button>
+        <p id="paraula_secreta"></p>
+
+        <div id="win">
+            <p>Has guanyat!</p>
+            <p id="guanyador"></p>
+            <br>
+            <button id="boto2" class="boto2" onclick="Inicialitzar()">TORNAR A JUGAR</button>
+        </div>
+
+        <div id="lose">
+            <br>
+            <p>Has perdut!</p>
+            <button id="boto3" class="boto3" onclick="Inicialitzar()">TORNAR A JUGAR</button>
+            
+        </div>
+    </div>
+    
+
+
+    <div class="llistat_lletres">
+    <br>
+    <h2>LLISTAT DE LLETRES</h2>
+    <br>
+    <p id="output_llistat_lletres"></p>
+    
+    </div>
+    
+
+    <script src="JS/script.js"></script>
+</body>
+
+
+</html>
